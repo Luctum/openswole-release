@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="dark light" />
+    <title>Openswole</title>
+    <link rel="icon" href="favicon.png" />
+    <link rel="stylesheet" href="tokens.css" />
+    <link rel="stylesheet" href="styles.css" />
+    <script type="module" src="main.js"></script>
+  </head>
+  <body>
+    <header class="header">
+      <h1 id="title" class="title"></h1>
+      <div id="languages" class="languages" role="group">
+        <button type="button" class="chip" data-language="fr" lang="fr">FR</button>
+        <button type="button" class="chip" data-language="en" lang="en">EN</button>
+      </div>
+      <button
+        id="syntax"
+        type="button"
+        class="btn text"
+        aria-expanded="false"
+        aria-controls="syntax-panel"
+      ></button>
+      <button id="skill" type="button" class="btn text" aria-haspopup="dialog"></button>
+    </header>
+    <dialog id="skill-dialog" class="dialog" aria-labelledby="skill-title"></dialog>
+    <ul id="syntax-panel" class="syntax" hidden></ul>
+    <main class="layout" data-zone="text">
+      <div id="tabs" class="tabs" role="tablist"></div>
+      <details id="outline" class="outline" open>
+        <summary id="outline-title" class="outline-title"></summary>
+        <ul id="outline-list" class="outline-list"></ul>
+      </details>
+      <section id="zone-text" class="write" aria-labelledby="text-heading">
+        <h2 id="text-heading" class="visually-hidden"></h2>
+        <div id="shortcuts" class="shortcuts" role="toolbar"></div>
+        <div class="editor-bar">
+          <div id="status" class="stack" role="status" aria-live="polite"></div>
+          <button id="numbers" type="button" class="chip option" aria-pressed="true"></button>
+        </div>
+        <div id="editor" class="editor"></div>
+        <div id="example" class="examples" hidden>
+          <button
+            id="example-toggle"
+            type="button"
+            class="btn"
+            aria-expanded="false"
+            aria-controls="example-list"
+          ></button>
+          <ul id="example-list" class="example-list" hidden></ul>
+        </div>
+      </section>
+      <section id="zone-preview" class="read" role="tabpanel" aria-labelledby="tab-preview">
+        <div id="preview"></div>
+      </section>
+      <section id="zone-volume" class="read" role="tabpanel" aria-labelledby="tab-volume">
+        <div id="volume"></div>
+      </section>
+    </main>
+    <footer class="footer">
+      <p id="notice" class="notice" role="status" aria-live="polite" hidden></p>
+      <button id="copy-link" type="button" class="btn"></button>
+      <button id="copy" type="button" class="btn primary"></button>
+    </footer>
+  </body>
+</html>
