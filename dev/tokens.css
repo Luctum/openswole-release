@@ -83,6 +83,7 @@
   --c-potential-outline: #B39DDB;
   --c-potential-fill: #3A3250;
   --c-potential-text: #C9B8EC;
+  --c-potential-tint: #24232B;
   --c-code-background: #161918;
   --c-code-active-line: #1F2322;
   --c-code-selection: #2F3A44;
@@ -127,10 +128,14 @@
   --layout-exercise-gutter: 8px;
   --layout-previous-width: 72px;
   --layout-previous-min-width: 40px;
+  --layout-previous-compact-min-width: 36px;
   --layout-reps-rir-width: 80px;
+  --layout-range-dash-width: 8px;
   --layout-group-rail: 2px;
   --layout-set-type-code-width: 32px;
-  --layout-set-row-height: 44px;
+  --layout-set-row-height: 40px;
+  --layout-set-type-width: 34px;
+  --layout-set-done-width: 38px;
   --layout-rir-badge-width: 20px;
   --layout-trend-icon-size: 20px;
   --layout-comparison-value-characters: 9px;
@@ -229,6 +234,7 @@
   --c-potential-outline: #6B4FA3;
   --c-potential-fill: #E4DCF3;
   --c-potential-text: #4C3580;
+  --c-potential-tint: #F4F2F7;
   --c-code-background: #FBFCF9;
   --c-code-active-line: #F2F4EF;
   --c-code-selection: #CFE0EE;
